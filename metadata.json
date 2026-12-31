@@ -1,0 +1,6 @@
+{
+  "name": "Relic Horizon",
+  "description": "A 2.5D raycasted first-person shooter treasure-hunting adventure across 5 escalating regions with autonomous allied squad bots, multi-species enemies, destructible cover, and elemental weapons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
